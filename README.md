@@ -1,14 +1,14 @@
 # Hi 👋, I'm Amal TAIBI IMMRANI  
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Hello+World!;I'm+a+Full+Stack+Engineer;Frontend+(React)+%7C+Backend+(%26+SpringBoot);Welcome+to+my+GitHub!&center=true&width=600&height=45)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Hello+World!;I'm+a+State+Software+Engineer;Full+Stack+Developer+(React+%7C+SpringBoot+%7C+Laravel);Welcome+to+my+GitHub!¢er=true&width=650&height=45)
 
 ---
 
 ## 👩‍💻 About Me  
-🎓 Passionate **Software Engineering Student** from Morocco  
-💻 **Full Stack Engineer** — *Frontend (React) | Backend (Angular & SpringBoot)*  
-📚 Strong foundation in **C, C++, Java, C#, SQL (PostgreSQL, MySQL, Oracle)**  
-🚀 Love building scalable, secure, and modern applications  
+🎓 **State Engineer in Computer Science** (Ingénieur d'État) from Morocco  
+💻 **Full Stack Software Engineer** — *Frontend (React, Angular) | Backend (Spring Boot, Laravel)*  
+📚 Strong foundation in **Java, PHP, TypeScript/JavaScript, C#, C++, C, and SQL (PostgreSQL, MySQL, Oracle)**  
+🚀 Passionate about designing and building scalable, secure, and modern web applications  
 
 ---
 
@@ -29,14 +29,12 @@
   </a>
 </p>
 
-
-
 ---
 
 ## 🛠️ Languages & Tools  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,js,php,laravel,java,spring,cs,cpp,c,mysql,postgres,oracle,git,linux" />
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,bootstrap,php,laravel,java,spring,cs,cpp,c,mysql,postgres,oracle,docker,git,linux" />
 </p>
 
 ---
@@ -50,6 +48,5 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AmalImraniT&show_icons=true&title_color=00c8ff&text_color=0f4c75&icon_color=00c8ff&bg_color=ffffff&border_color=00c8ff" alt="GitHub Stats"/>
 </p>
-
 
 ---
